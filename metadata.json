@@ -1,0 +1,6 @@
+{
+  "name": "Laser Car Wash",
+  "description": "Premium modern car wash and detailing studio in Umm Al Quwain, UAE with 4.6-star rating and precision car care services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
